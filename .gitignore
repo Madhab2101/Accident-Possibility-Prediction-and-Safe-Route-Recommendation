@@ -1,0 +1,6 @@
+/.venv
+osm_bengaluru.graphml 
+backend/data/osm_bengaluru.graphml
+backend/data/*.graphml
+data/osm_bengaluru.graphml
+data/*.graphml

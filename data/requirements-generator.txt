@@ -1,0 +1,12 @@
+osmnx>=1.2
+networkx
+pandas
+numpy
+geopandas
+shapely
+requests
+tqdm
+scikit-learn
+xgboost
+python-dotenv
+kaggle
